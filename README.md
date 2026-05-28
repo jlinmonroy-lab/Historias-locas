@@ -1,1 +1,1 @@
-This fila contains a madlib game. Version 1.
+This file contains a madlib game. Version 1.
